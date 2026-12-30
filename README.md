@@ -78,7 +78,7 @@ This adapter would not have been possible without the great work of @inbux (http
 MIT License
 
 
-Copyright (c) 2025-2026 iobroker-community-adapters <iobroker-community-adapters@gmx.de>  
+Copyright (c) 2025-2027 iobroker-community-adapters <iobroker-community-adapters@gmx.de>  
 Copyright (c) 2024 inbux <inbux.development@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
